@@ -2,7 +2,7 @@
 ![Screenshot](https://github.com/PiotrekZarzycki/Decomposition-Calorimetric-Spectra/blob/master/Fitting_02.png)
 
 This is a beta version of an automatic fitting and decomposition code for the differential scanning calorimetry (DSC) spectra into a sum of various types of Gaussian-like peaks. The number of peaks and their types are set by a user. The optimization procedure fits their sum to reproduce the experimental spectrum that is read from the data.
-The constituent functions are of the following types:** Gauss, Hubbert, Lorentz.** 
+The constituent functions are of the following types: **Gauss, Hubbert, Lorentz.** 
 If you are unhappy with the curve-fitting, you can manually change the values of fitting parameters.
 
 This code was written as an exercise after the Holliday break 2017 (11 January/2017). 
